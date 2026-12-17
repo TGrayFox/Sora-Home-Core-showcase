@@ -1,0 +1,14 @@
+{
+  "name": "Sora-Home-Core-showcase",
+  "description": "Engineering showcase of Sora Home Core: local-AI assistant architecture, household workflows and privacy-conscious presentation.",
+  "topics": [
+    "nextjs",
+    "typescript",
+    "ollama",
+    "local-ai",
+    "capacitor",
+    "software-architecture",
+    "ai-assisted-development"
+  ],
+  "homepage": "https://ekn8xt.com"
+}

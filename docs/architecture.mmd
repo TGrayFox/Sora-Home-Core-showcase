@@ -1,0 +1,6 @@
+flowchart LR
+  WEB["Web interface"] --> API["Next.js application routes"]
+  ANDROID["Android / Capacitor sources"] -.-> API
+  API --> STORE["Private application data"]
+  API --> MODEL["Ollama / local model adapter"]
+  API -.-> OPTIONAL["Optional online / push services"]
